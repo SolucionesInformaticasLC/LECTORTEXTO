@@ -702,7 +702,7 @@
     function formatearTextoCrudo(texto) {
         // Elimina símbolos "-" y "*", reemplaza saltos de línea por espacio simple y colapsa espacios múltiples
         return texto
-            .replace(/[-*#]/g, '')
+            .replace(/[-*#_]/g, '')
             .replace(/[\r\n]+/g, ' ')
             .replace(/\s+/g, ' ')
             .trim();
